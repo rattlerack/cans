@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.23"
+repository = "https://github.com/jowharshamshiri/buzztail"
+folder = "."
+commit = "17ce810e4a0372bda10da2b3e529f622d3aad031"
+sha256 = "10ce937c943406eb923ccc093e024a1aed79e7bff1384c29264f729c8b092ce9"
