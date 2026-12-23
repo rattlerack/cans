@@ -37,18 +37,15 @@ Nothing else in a published version's table changes, and it is never removed.
 The can's owner opens the pull request, or says in it that they agree. A change of owner needs the new owner's word too. A
 maintainer may yank or revoke a version without the owner.
 
-## What happens to a pull request
+## What you get
 
-A maintainer reads it, and the source it names, and merges it. No program checks it or answers here.
+Once your pull request is merged, the version is published with the next catalog. `rack add NAME` then adds it to any project, and
+its page on [rattlerack.com](https://rattlerack.com) shows its README, its proof report and a link to your repository.
+The registry serves its archive from then on, whatever becomes of your repository. Until then, keep the commit where it is.
 
-What is merged is published when a maintainer next publishes the catalog. Each new version is then fetched at its commit,
-checked against the [publication policy](https://github.com/rattlerack/rack/blob/main/docs/reference/registry.md#can-policy) and the
-entry's digest, and built with every proof checked and its tests run. A version that fails is left out of the catalog, and a
-maintainer says why in its pull request: correct the entry by another one, or push a corrected commit to your repository and
-name that.
-
-Until the version is published, keep the commit where it is; afterwards the registry serves the can's archive, and nothing
-depends on your repository.
+A version is published only if its source is what the entry says and fits the
+[publication policy](https://github.com/rattlerack/rack/blob/main/docs/reference/registry.md#can-policy), its proofs check and its tests pass. If one is not,
+you are told why in its pull request: correct it, and open another.
 
 ## The format
 

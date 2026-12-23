@@ -5,9 +5,9 @@ proofs, and added to a project with `rack add NAME`. This repository is the inde
 public GitHub repository its source is in, and the exact commit of every published version. The source itself stays in
 its author's repository.
 
-A can or a new version of one is proposed by a pull request here, which RattleRack's maintainers read and merge. What is on
-`main` is approved: when they next publish the catalog, each new version is built from its own repository at that commit,
-with every proof checked and its tests run, and published. [CONTRIBUTING.md](CONTRIBUTING.md) says how to propose one.
+To publish a can, or a new version of one, open a pull request here: [CONTRIBUTING.md](CONTRIBUTING.md) says how. Once it is merged,
+the version is published with the next catalog. Anyone can then add it to a project, and it has a page on
+[rattlerack.com](https://rattlerack.com).
 
 | Folder | Holds |
 |---|---|
