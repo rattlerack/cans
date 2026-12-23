@@ -1,7 +1,7 @@
 # How to add a can, or change one
 
 A pull request here changes one file, `cans/NAME.toml`, the entry of the can NAME. The source stays in your own
-repository. rack's guide [How to publish a rattle can](https://github.com/rattlerack/rack/blob/main/docs/how-to/publish-a-can.md)
+repository. rack's guide [How to publish a rattle can](https://rattlerack.com/docs/how-to/publish-a-can)
 says how to get a library ready.
 
 ## Add a version
@@ -52,5 +52,5 @@ it when the file starts with:
 #:schema ../schema/entry.schema.json
 ```
 
-[rack's registry reference](https://github.com/rattlerack/rack/blob/main/docs/reference/registry.md#the-index-of-cans)
+[rack's registry reference](https://rattlerack.com/docs/reference/registry#the-index-of-cans)
 defines every field and rule.
