@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "1.0.0"
+repository = "https://github.com/jowharshamshiri/hexbite"
+folder = "."
+commit = "6439b5810c2131cd0c5399f5dbbbc4973835e8ef"
+sha256 = "6adfe32c96b89bf179965d22499f8af449ddf64c5ff72410da19f8e37c25333e"
