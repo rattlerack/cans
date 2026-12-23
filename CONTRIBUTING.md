@@ -1,7 +1,7 @@
 # How to add a can, or change one
 
 A pull request here changes one file, `cans/NAME.toml`, the entry of the can NAME. The source stays in your own
-repository. rack's guide [How to publish a rattle can](https://rattlerack.com/docs/how-to/publish-a-can)
+repository. rack's guide [Submit a rattle can](https://rattlerack.com/docs/how-to/publish-a-can)
 says how to get a library ready.
 
 ## Add a version

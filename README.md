@@ -7,6 +7,8 @@ its author's repository.
 
 ## Submit a can
 
+rack's first release is coming, and a can is prepared with it.
+
 Open a pull request here, using its template. It adds or changes one file, `cans/NAME.toml`. Your source stays in your own
 repository. Once it is merged by the community, the can is available in the rattle can registry: anyone adds it with `rack add NAME`.
 
