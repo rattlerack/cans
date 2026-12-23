@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.5.114"
+repository = "https://github.com/jowharshamshiri/basilisk"
+folder = "."
+commit = "6dd396a65c939cac1ae418ca2aa1d7712d6c2f31"
+sha256 = "9497391dd6be09f73a20b812ca78cb2111d8ee9ebfaec2b0eacf8ac43808822b"
