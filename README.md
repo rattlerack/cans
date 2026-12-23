@@ -8,8 +8,13 @@ its author's repository.
 A can or a new version of one is proposed by a pull request here. RattleRack's maintainers review it, build it from that
 repository at that commit with every proof checked and its tests run, and publish it.
 
-**The index does not take submissions yet.** How an entry is written, and the checks a pull request passes, are being
-made.
+**The index does not take submissions yet**: the checks a pull request passes are being made. [CONTRIBUTING.md](CONTRIBUTING.md)
+says how it will work.
+
+| Folder | Holds |
+|---|---|
+| `cans/` | an entry for each can, `NAME.toml` |
+| `schema/` | the format of an entry, for editors |
 
 RattleRack is independent, community-operated tooling, not affiliated with or endorsed by Rattle's authors. Rattle is an
 experimental research language: a proof checked here is a check by that research toolchain, not a security review and not

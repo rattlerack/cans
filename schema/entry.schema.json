@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/rattlerack/cans/blob/main/schema/entry.schema.json",
+  "title": "A can's entry in RattleRack's index",
+  "description": "cans/NAME.toml: who owns the can NAME, and where the source of each of its versions is.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "owner", "owner-id", "version"],
+  "properties": {
+    "schema": { "const": 1 },
+    "owner": {
+      "description": "The owner's GitHub login.",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9](-?[A-Za-z0-9])*$",
+      "maxLength": 39
+    },
+    "owner-id": {
+      "description": "The owner's numeric GitHub id: gh api user --jq .id",
+      "type": "integer",
+      "minimum": 1
+    },
+    "version": {
+      "description": "One [[version]] table for each version, the newest last.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["version", "repository", "folder", "commit", "sha256"],
+        "not": { "required": ["yanked", "revoked"] },
+        "properties": {
+          "version": {
+            "description": "MAJOR.MINOR.PATCH, as rack.toml has it.",
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+          },
+          "repository": {
+            "description": "The public repository the source is in.",
+            "type": "string",
+            "pattern": "^https://github\\.com/[A-Za-z0-9](-?[A-Za-z0-9])*/[A-Za-z0-9._-]{1,100}$"
+          },
+          "folder": {
+            "description": "The can's folder from the repository's root, or . for the root.",
+            "type": "string",
+            "pattern": "^(\\.|[^/\\\\]+(/[^/\\\\]+)*)$"
+          },
+          "commit": {
+            "description": "The full commit, on a branch or tag of the repository.",
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "sha256": {
+            "description": "The SHA-256 of the can's archive, as rack can prepare gives it.",
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "yanked": {
+            "description": "Why new projects should not select this version.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "revoked": {
+            "description": "Why nobody may use this version. This is final.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          }
+        }
+      }
+    }
+  }
+}
