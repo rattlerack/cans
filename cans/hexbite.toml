@@ -3,8 +3,8 @@ owner = "jowharshamshiri"
 owner-id = 8168645
 
 [[version]]
-version = "0.2.23"
+version = "0.3.28"
 repository = "https://github.com/jowharshamshiri/hexbite"
 folder = "."
-commit = "80052ded77ccb33215ceb9657649f2e7b28f9615"
-sha256 = "55637e7abe2663a15b80f91f08a02655138ecfce63ae0fc604b129735194e1eb"
+commit = "69b379c80f6a167f2b7b8fa674ffd78871acb1cf"
+sha256 = "cb8c6af1c6f56b77a160f93dd49f143652d1d558ab625b6c77a8b13f96ff9971"
