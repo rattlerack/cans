@@ -5,9 +5,12 @@ proofs, and added to a project with `rack add NAME`. This repository is the inde
 public GitHub repository its source is in, and the exact commit of every published version. The source itself stays in
 its author's repository.
 
-To publish a can, or a new version of one, open a pull request here: [CONTRIBUTING.md](CONTRIBUTING.md) says how. Once it is merged,
-the version is published with the next catalog. Anyone can then add it to a project, and it has a page on
-[rattlerack.com](https://rattlerack.com).
+## Submit a can
+
+Open a pull request here, using its template. It adds or changes one file, `cans/NAME.toml`. Your source stays in your own
+repository. Once it is merged by the community, the can is available in the rattle can registry: anyone adds it with `rack add NAME`.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) says what the file holds.
 
 | Folder | Holds |
 |---|---|

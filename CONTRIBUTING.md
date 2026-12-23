@@ -18,7 +18,7 @@ says how to get a library ready.
    ```
 
    `gh api user --jq .id` prints your id. The login named here becomes the can's owner.
-4. Open a pull request from your fork of this repository.
+4. Open a pull request from your fork of this repository, using its template.
 
 Each can that yours depends on must be published first.
 
@@ -37,15 +37,11 @@ Nothing else in a published version's table changes, and it is never removed.
 The can's owner opens the pull request, or says in it that they agree. A change of owner needs the new owner's word too. A
 maintainer may yank or revoke a version without the owner.
 
-## What you get
+## Once it is merged
 
-Once your pull request is merged, the version is published with the next catalog. `rack add NAME` then adds it to any project, and
-its page on [rattlerack.com](https://rattlerack.com) shows its README, its proof report and a link to your repository.
-The registry serves its archive from then on, whatever becomes of your repository. Until then, keep the commit where it is.
-
-A version is published only if its source is what the entry says and fits the
-[publication policy](https://github.com/rattlerack/rack/blob/main/docs/reference/registry.md#can-policy), its proofs check and its tests pass. If one is not,
-you are told why in its pull request: correct it, and open another.
+The can is available in the rattle can registry: anyone adds it with `rack add NAME`. If a version cannot be published, because its source is
+not what the entry says or a proof or test fails, you are told why in its pull request. Keep the commit where it is until the
+version is available; the registry serves its archive from then on, whatever becomes of your repository.
 
 ## The format
 
