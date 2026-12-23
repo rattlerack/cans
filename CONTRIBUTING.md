@@ -7,8 +7,8 @@ says how to get a library ready.
 ## Add a version
 
 1. Commit the library in a public repository on GitHub, and push the commit to a branch or tag.
-2. In the library's folder, run `rack can prepare --out ../prepared`. It builds the library with every proof checked, runs
-   its tests, and writes `../prepared/version.toml`.
+2. In the library's folder, on Ubuntu 24.04, run `rack lock` and then `rack can prepare --out ~/prepared`. It builds the library
+   with every proof checked, runs its tests, and writes `~/prepared/version.toml`.
 3. Add that table at the end of `cans/NAME.toml`. For a new can, make the file and start it with who you are:
 
    ```toml
@@ -18,7 +18,7 @@ says how to get a library ready.
    ```
 
    `gh api user --jq .id` prints your id. The login named here becomes the can's owner.
-4. Open a pull request.
+4. Open a pull request from your fork of this repository.
 
 Each can that yours depends on must be published first.
 
@@ -32,23 +32,23 @@ Each can that yours depends on must be published first.
 
 Nothing else in a published version's table changes, and it is never removed.
 
-## Who must agree
+## Whose can it is
 
-The can's owner opens the pull request, or approves it as it stands. A change of owner needs the new owner too. A push after
-an approval needs a new approval. A maintainer may yank or revoke a version without the owner.
+The can's owner opens the pull request, or says in it that they agree. A change of owner needs the new owner's word too. A
+maintainer may yank or revoke a version without the owner.
 
 ## What happens to a pull request
 
-| Check | What it does | When |
-|---|---|---|
-| `cans/entry` | fetches the source at that commit, checks it against the [publication policy](https://github.com/rattlerack/rack/blob/main/docs/reference/registry.md#can-policy), and compares its archive's digest with the entry's; it runs nothing of yours | on every push |
-| `cans/build` | builds the can with every proof checked and runs its tests | once a maintainer has approved that commit |
+A maintainer reads it, and the source it names, and merges it. No program checks it or answers here.
 
-A check that fails says why in a comment, naming the rule and the file. Correct the entry, or push a corrected commit to your
-repository and name that one here.
+What is merged is published when a maintainer next publishes the catalog. Each new version is then fetched at its commit,
+checked against the [publication policy](https://github.com/rattlerack/rack/blob/main/docs/reference/registry.md#can-policy) and the
+entry's digest, and built with every proof checked and its tests run. A version that fails is left out of the catalog, and a
+maintainer says why in its pull request: correct the entry by another one, or push a corrected commit to your repository and
+name that.
 
-A maintainer then reviews the source and merges. The version is published with the next signed catalog. Until then, keep the
-commit where it is; afterwards the registry serves the can's archive, and nothing depends on your repository.
+Until the version is published, keep the commit where it is; afterwards the registry serves the can's archive, and nothing
+depends on your repository.
 
 ## The format
 
