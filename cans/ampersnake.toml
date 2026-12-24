@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.68"
+repository = "https://github.com/jowharshamshiri/ampersnake"
+folder = "."
+commit = "5cd4fa565433f8b2fd4e4af67b1a511db7700f76"
+sha256 = "c62ccefca12eaf773fefae1e8311ddb906f55f9b2a93e1ca505fb23b576afdd4"
