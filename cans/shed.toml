@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.51"
+repository = "https://github.com/jowharshamshiri/shed"
+folder = "."
+commit = "427481dba754e5c6e97ca8fcbc5f1a99b601190b"
+sha256 = "9a11b5b138a4d468fa149bf999121c9591fc8c2ab1e246f37e549aa57fbbe9e5"
