@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.23"
+repository = "https://github.com/jowharshamshiri/tincan"
+folder = "."
+commit = "1aa35c7e739c9a7886e097d04e82503c9db7fbcc"
+sha256 = "e6bd3baca51c39c0e820063ee9849864676105bebceb5a524ce41fe8104e7f01"
