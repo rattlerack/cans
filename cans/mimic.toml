@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.61"
+repository = "https://github.com/jowharshamshiri/mimic"
+folder = "."
+commit = "b9ead727d930dd5ee6a0449648b9614b27233fc9"
+sha256 = "e8ca539ebf3afd6f589e559e60035315a779b4b4f8b7a5a7f0ac5450884776b7"
