@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/hexbite"
 folder = "."
 commit = "69b379c80f6a167f2b7b8fa674ffd78871acb1cf"
 sha256 = "cb8c6af1c6f56b77a160f93dd49f143652d1d558ab625b6c77a8b13f96ff9971"
+
+[[version]]
+version = "0.4.33"
+repository = "https://github.com/jowharshamshiri/hexbite"
+folder = "."
+commit = "b7936185ed8e884d5439c409833ca522278637c4"
+sha256 = "6d7da78b76282b2e5155cce650efe329115746fa787c1e18bec731bf829a1398"
