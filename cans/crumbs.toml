@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.76"
+repository = "https://github.com/jowharshamshiri/crumbs"
+folder = "."
+commit = "a7bf6a5b18b64a8a284b266bcee6fb7cb6f23877"
+sha256 = "6782778cac68e88cbf154328e517c8c33a8481eda9a7149985b7120dc79dea4c"
