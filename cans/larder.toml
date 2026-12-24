@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.3.49"
+repository = "https://github.com/jowharshamshiri/larder"
+folder = "."
+commit = "90b96de2456337e30945e1946b6d3ccb9d247afb"
+sha256 = "4b0d2f1da451f0451255c0e6fe6ee6bec5909f7c7ab30718ec705a29e58c5765"
