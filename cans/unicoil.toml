@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.59"
+repository = "https://github.com/jowharshamshiri/unicoil"
+folder = "."
+commit = "f1465611a97ebc153ce2f7a4f0d7d2f7d4cf00c5"
+sha256 = "46dd2eccfb9fcc0bfd2bda32df4b669c8272f86dea4dbce85476a58e12027500"
