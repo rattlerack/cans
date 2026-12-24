@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/mathcan"
 folder = "."
 commit = "0512dae6f43b699b675afdf7e2005c99d215b165"
 sha256 = "8cc5235d8bd527b52bf261502e5c02ba6f1c3ef99dbf3f1345576ac5d01165b7"
+
+[[version]]
+version = "0.3.38"
+repository = "https://github.com/jowharshamshiri/mathcan"
+folder = "."
+commit = "0246999514c82f96334efab9f374ed10e92c53cd"
+sha256 = "00e722efb0196945caffa014acc78c4230674b003f47ae88557a6140cc728c4f"
