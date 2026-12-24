@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.58"
+repository = "https://github.com/jowharshamshiri/coral"
+folder = "."
+commit = "7cf108b23b9a1371aec903ea5f97d51d9fa57a16"
+sha256 = "c673f1dfcbceb4c30295efadd5db3125f6bfdf512ee35ce3e205aa835cdcc0ae"
