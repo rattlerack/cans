@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.381"
+repository = "https://github.com/jowharshamshiri/jaws"
+folder = "."
+commit = "b17bac4181384ef600bfc5a069f0e123ffcfbff1"
+sha256 = "e340fc9a4332506c17d13e46e2696cc09a466c57f905b98253a204b39a3d9892"
