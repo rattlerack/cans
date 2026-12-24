@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.49"
+repository = "https://github.com/jowharshamshiri/almanac"
+folder = "."
+commit = "08762ddd58e61e559a70752e872766be5837e8c5"
+sha256 = "22eeb95edd639a2a21dbedcadf16f485c4eb0aadc3e4062074c2fba7ceb9176d"
