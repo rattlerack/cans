@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.60"
+repository = "https://github.com/jowharshamshiri/nest"
+folder = "."
+commit = "f99a0c7dad0406cdd23162c34c004c9ad8acae98"
+sha256 = "53d0282be28f9ed9c8e751f71cf1fd6ca23c950554d37fcca7b4446be02816b5"
