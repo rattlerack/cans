@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.38"
+repository = "https://github.com/jowharshamshiri/tinseal"
+folder = "."
+commit = "19f9735a4c104caf553812481a8ce24f786a4a9b"
+sha256 = "93293ce36bcc4f92a806c19eeeebe9d80fc4e020317c2f9c01eaf23d31d989e0"
