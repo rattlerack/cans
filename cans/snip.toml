@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.5.110"
+repository = "https://github.com/jowharshamshiri/snip"
+folder = "."
+commit = "53134c60c7704331ef6193f97676818f9b2b565e"
+sha256 = "8621459c95ffe6d7504b19bdb017475de961941f69bc4a5cbaaea12b41fe1d07"
