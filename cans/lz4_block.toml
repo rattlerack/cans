@@ -1,0 +1,10 @@
+schema = 1
+owner = "safdafang"
+owner-id = 111895378
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/safdafang/rattle-lz4"
+folder = "block"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
