@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.6.123"
+repository = "https://github.com/jowharshamshiri/forage"
+folder = "."
+commit = "b4f4f1d233c7c71aa8cd146772920909dc38024a"
+sha256 = "8f31be63c420b5fc71af5d8d1200ac5f30254d95ff62e6d40a4b2966e994f0bd"
