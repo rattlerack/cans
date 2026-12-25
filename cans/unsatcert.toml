@@ -1,0 +1,10 @@
+schema = 1
+owner = "BackendCat"
+owner-id = 198062520
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/BackendCat/unsatcert"
+folder = "checker"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
