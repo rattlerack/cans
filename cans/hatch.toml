@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.3.167"
+repository = "https://github.com/jowharshamshiri/hatch"
+folder = "."
+commit = "70f351bee3c53aa5b06a7cbd17ea946860d216f3"
+sha256 = "dafe1183a1c5c02d31dfcfb3bf3a6c0d59c94471fe9e84f95e0b10920a5ce370"
