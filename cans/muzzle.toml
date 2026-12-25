@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.4.83"
+repository = "https://github.com/jowharshamshiri/muzzle"
+folder = "."
+commit = "19352ab14f56c0b45e010543480d65f2c6201666"
+sha256 = "b6d3f6de1fbdd935c75a8addec682ac99657e447111e6ea12c044e902e030723"
