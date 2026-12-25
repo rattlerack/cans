@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.4.89"
+repository = "https://github.com/jowharshamshiri/slither"
+folder = "."
+commit = "4efb3580dbf05d93fbd4f79a0137c11084b05b3d"
+sha256 = "aa18b945299b6fead2012a3efc2025ce6c661a25cbac8ba6ed8c7447b6153622"
