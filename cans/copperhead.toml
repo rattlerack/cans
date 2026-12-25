@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.4.92"
+repository = "https://github.com/jowharshamshiri/copperhead"
+folder = "."
+commit = "df8c6df2d4f1832751df110ef9b0f2716bdcd5b2"
+sha256 = "d3bf87664e238d83470988d07f5b9346845d319dd1b095bb016a917a60c7b5ad"
