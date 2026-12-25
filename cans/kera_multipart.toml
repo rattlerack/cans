@@ -1,0 +1,10 @@
+schema = 1
+owner = "benelog"
+owner-id = 910151
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/benelog/keratine"
+folder = "kera-multipart"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
