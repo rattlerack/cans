@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.58"
+repository = "https://github.com/jowharshamshiri/kink"
+folder = "."
+commit = "223d323908550136e0f29a8ef4f92ceabfb29bab"
+sha256 = "1ee5e1df0a207137ed11c91d1715436b961b3197e25e373d90fd12bfb2d96bd0"
