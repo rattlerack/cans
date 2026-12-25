@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/strike"
 folder = "."
 commit = "82d50325134f69858afd4e5ea54806d04142e041"
 sha256 = "34da41c9566913f0706eadf61fd155a003eb144a0a95f1f007abc15d5ea7d54d"
+
+[[version]]
+version = "0.7.126"
+repository = "https://github.com/jowharshamshiri/strike"
+folder = "."
+commit = "a134a8aaca424b0e18d9971d2bba6bf5e1e52110"
+sha256 = "1e3af71fd1d4e154699ca4cedc3ad44ba7f814d0421aaf7a0481454ee21e271e"
