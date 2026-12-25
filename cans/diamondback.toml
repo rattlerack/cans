@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.6.180"
+repository = "https://github.com/jowharshamshiri/diamondback"
+folder = "."
+commit = "a70e84f18ad77179c06059966a6fb0e4085f27ba"
+sha256 = "bc72fd8b8e12273f857662a1766d7469b736c8368073b3dc6cf3b6b0c8d224e3"
