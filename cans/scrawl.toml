@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.10.134"
+repository = "https://github.com/jowharshamshiri/scrawl"
+folder = "."
+commit = "691055fdd7d5096ab02dcddaaf74ccbf8d326a1f"
+sha256 = "eb174d56c0af469ffc1e559247b70753feaea8324240de9a28e4e0a5789ad7d5"
