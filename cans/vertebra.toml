@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.3.83"
+repository = "https://github.com/jowharshamshiri/vertebra"
+folder = "."
+commit = "cf88ae87950f49fdcb4acd213d9999d6af729d07"
+sha256 = "852a3a143aa0bb2e8c380ef66ecc8660c095c3c2b72de5017479dca4ce0cbd9a"
