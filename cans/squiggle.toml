@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.243"
+repository = "https://github.com/jowharshamshiri/squiggle"
+folder = "."
+commit = "b2151a5b45e9ee71b8aa30e32effc57415f87620"
+sha256 = "23122e8804b3b1a73ccfebc240c20e4343d014b5d067f799439e2e2b90b995d2"
