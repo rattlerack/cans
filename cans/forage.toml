@@ -3,8 +3,8 @@ owner = "jowharshamshiri"
 owner-id = 8168645
 
 [[version]]
-version = "0.6.123"
+version = "0.12.160"
 repository = "https://github.com/jowharshamshiri/forage"
 folder = "."
-commit = "b4f4f1d233c7c71aa8cd146772920909dc38024a"
-sha256 = "8f31be63c420b5fc71af5d8d1200ac5f30254d95ff62e6d40a4b2966e994f0bd"
+commit = "4768e0af305b9ce1cae307e3ab1ea6caff496b8f"
+sha256 = "d5a352b30f3b29440483c8b4953dc3e92059cfeb810ca14ec7fe67531dcb7d4f"
