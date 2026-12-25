@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.49"
+repository = "https://github.com/jowharshamshiri/canister"
+folder = "."
+commit = "bd9635b0fdee699c904c93b484b1c9f267a3b670"
+sha256 = "08af6038d68a12a4a8b403a2b4ab36969b55f608fc495111638f09ae8a530827"
