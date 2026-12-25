@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.2.63"
+repository = "https://github.com/jowharshamshiri/forktongue"
+folder = "."
+commit = "634e6a6cfadb0bb80470b90de52c99320fb34256"
+sha256 = "58e3136084e50b40913704b5c2988b1120c459a0b70fd9376167cfcc8eff76e2"
