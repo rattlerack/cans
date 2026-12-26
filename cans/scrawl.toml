@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/scrawl"
 folder = "."
 commit = "98f31547010a94a543f74798684b54daf7df7c74"
 sha256 = "ffe23e341d6acba4683060bc906c0daa34f92a79cd4ebeea44e7d6e8eabaca8f"
+
+[[version]]
+version = "0.14.174"
+repository = "https://github.com/jowharshamshiri/scrawl"
+folder = "."
+commit = "35a7b4b0b7be08339433b1173149cb596be03484"
+sha256 = "3ff8bc0eeb5b97c2ada73efc8d7db876150775a4be9bdb56f34d566b41296e5b"
