@@ -1,0 +1,10 @@
+schema = 1
+owner = "apenugon"
+owner-id = 854422
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/apenugon/rattle-fin"
+folder = "money"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
