@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/muzzle"
 folder = "."
 commit = "19352ab14f56c0b45e010543480d65f2c6201666"
 sha256 = "b6d3f6de1fbdd935c75a8addec682ac99657e447111e6ea12c044e902e030723"
+
+[[version]]
+version = "0.5.91"
+repository = "https://github.com/jowharshamshiri/muzzle"
+folder = "."
+commit = "c716727a8951a443cbd6a7fde0d88c2955d7dd91"
+sha256 = "90b43221428021d518a24e921f8dfd9e4505c12f39ec4f6bf13eb00e922da94b"
