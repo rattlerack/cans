@@ -1,0 +1,10 @@
+schema = 1
+owner = "dinabandhuk"
+owner-id = 173915797
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/dinabandhuk/iso20022"
+folder = "common/iban"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
