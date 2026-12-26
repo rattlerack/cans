@@ -1,0 +1,10 @@
+schema = 1
+owner = "ay27"
+owner-id = 3942031
+
+[[version]]
+version = "0.4.0"
+repository = "https://github.com/ay27/ratjson"
+folder = "crates/json_core"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
