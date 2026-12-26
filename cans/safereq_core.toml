@@ -1,0 +1,10 @@
+schema = 1
+owner = "quinneydavid"
+owner-id = 8313014
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/quinneydavid/exunique"
+folder = "core"
+commit = (the commit the author merges)
+sha256 = (written by rack can prepare for that commit)
