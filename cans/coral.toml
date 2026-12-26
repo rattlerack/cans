@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/coral"
 folder = "."
 commit = "5a4904a3401a41c2261812a315041578fd003269"
 sha256 = "fa752be61715572a0a33378e0e17d1d1c5c676a81a1005ce4cae16f97352610f"
+
+[[version]]
+version = "0.3.77"
+repository = "https://github.com/jowharshamshiri/coral"
+folder = "."
+commit = "c941a1505eab44c3b785a51d84e4b3fcc2bef713"
+sha256 = "044b3bf2946281a23b7cbb73a1b0ae523faf4034c6dbf0697ec15b241d75cc79"
