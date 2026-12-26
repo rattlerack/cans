@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/unicoil"
 folder = "."
 commit = "f1465611a97ebc153ce2f7a4f0d7d2f7d4cf00c5"
 sha256 = "46dd2eccfb9fcc0bfd2bda32df4b669c8272f86dea4dbce85476a58e12027500"
+
+[[version]]
+version = "0.3.66"
+repository = "https://github.com/jowharshamshiri/unicoil"
+folder = "."
+commit = "4740105fcdc56b09674182110fc97659c738316a"
+sha256 = "dd4b2b723df373d9fe16eb37ca041bfbacef597d9456e4de7a1fc83a2133dd1e"
