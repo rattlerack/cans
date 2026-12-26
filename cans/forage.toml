@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/forage"
 folder = "."
 commit = "4768e0af305b9ce1cae307e3ab1ea6caff496b8f"
 sha256 = "d5a352b30f3b29440483c8b4953dc3e92059cfeb810ca14ec7fe67531dcb7d4f"
+
+[[version]]
+version = "0.14.166"
+repository = "https://github.com/jowharshamshiri/forage"
+folder = "."
+commit = "636704fc2b03bbfc26f9d96a1873ca7511db16e0"
+sha256 = "6a9cedba7446199343eab878e8395e1e6047b33840e9dc060be4478aceabc1ba"
