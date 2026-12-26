@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/crumbs"
 folder = "."
 commit = "a7bf6a5b18b64a8a284b266bcee6fb7cb6f23877"
 sha256 = "6782778cac68e88cbf154328e517c8c33a8481eda9a7149985b7120dc79dea4c"
+
+[[version]]
+version = "0.3.85"
+repository = "https://github.com/jowharshamshiri/crumbs"
+folder = "."
+commit = "ea557c6183deb93079313554b0a1c10fac9504d1"
+sha256 = "926f43b61f44e67db4d01e614b2a2b049f9619aefb08a22b71d1acaaa78a60f2"
