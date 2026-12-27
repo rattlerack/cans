@@ -1,0 +1,11 @@
+schema = 1
+owner = "by77er"
+owner-id = 39721110
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/by77er/rattle-service"
+folder = "service"
+commit = "6cebd48b3a0faced7472a4afd1797ce2e08f28d6"
+sha256 = "6ef0fc67488e5ace46eaceb13f90bc01b75dfd1fc34cdcf09c65e567d31ecb4a"
+recipe = "b09326627d5041750373160c56ac532d37be7640be70fcdb39b9f2e80cc65256"
