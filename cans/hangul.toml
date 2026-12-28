@@ -1,0 +1,11 @@
+schema = 1
+owner = "kmsk99"
+owner-id = 67176062
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/kmsk99/rattle-hangul"
+folder = "hangul"
+commit = "24dbc054dd801e9e4db41586dd2112556be24c23"
+sha256 = "809ab974f21e2f80ac1b5b0595ac915e7b74f307cbbdd64924b7048d466f25fe"
+recipe = "2c6abcc16bcaf084576b0ec7c92c4cd64a51bc31214023ee0ac290d344ca0152"
