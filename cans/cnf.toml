@@ -1,0 +1,11 @@
+schema = 1
+owner = "ozanerdem"
+owner-id = 1264291
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/ozanerdem/sattle"
+folder = "cnf"
+commit = "d671dfeb7261d77746612cfdd639577eef7ca2ff"
+sha256 = "fa9b8edd551105e3eb1ab5ee71e09cf2f9983b9933f8b638b12262b908d8b2ad"
+recipe = "4b3e2888f2f7f209220bc1ef68cdb58d74e2703b85126e079020dd82216a4ad8"
