@@ -1,0 +1,11 @@
+schema = 1
+owner = "RattleNative"
+owner-id = 371675436
+
+[[version]]
+version = "0.12.0"
+repository = "https://github.com/RattleNative/rattle-osc7501"
+folder = "osc7501"
+commit = "96e339d530b2c97121173906d82438321ec2924b"
+sha256 = "d4ebf99c8509ec588c31bf5bff2ee72a85a054ed4da5bb30247260835bb95e1b"
+recipe = "e40e45371ff1d8f5c34272d944c4417c8c2f33d0a1de0905b9cf9b6b3c92d3d1"
