@@ -1,0 +1,11 @@
+schema = 1
+owner = "AnshulDesai"
+owner-id = 36732940
+
+[[version]]
+version = "0.3.0"
+repository = "https://github.com/AnshulDesai/rjq"
+folder = "proved/utf8"
+commit = "a248455f8abeb69638139f10387354e9dd29180a"
+sha256 = "2606ed0e1cf26f73131d50b27439e7d4c5ab461cc7be6e914d745232ab9a4a09"
+recipe = "576d12763557919c9427270d750d194445f3a0c49cf091fdc65cacf14ca87253"
