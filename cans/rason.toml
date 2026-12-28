@@ -1,0 +1,11 @@
+schema = 1
+owner = "relationalproof"
+owner-id = 370945957
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/relationalproof/rason"
+folder = "."
+commit = "5ac73b353ad22e74385e06df3d09c555919461e4"
+sha256 = "6423cddbb1fcdf844817fde15f52f1bc8dbc3f741e274f57e24217ce1375982a"
+recipe = "b96e4c3cfe79b8a44250872f0d101d7d8420b16cdeec3413e0490a3dd522148f"
