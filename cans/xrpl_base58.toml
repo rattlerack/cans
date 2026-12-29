@@ -1,6 +1,7 @@
 schema = 1
 owner = "LJ-XRPL"
 owner-id = 111569336
+bot = false
 
 [[version]]
 version = "0.1.15"
