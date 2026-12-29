@@ -1,6 +1,7 @@
 schema = 1
 owner = "RattleNative"
 owner-id = 371675436
+bot = false
 
 [[version]]
 version = "0.12.0"
