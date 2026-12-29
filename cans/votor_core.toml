@@ -1,6 +1,7 @@
 schema = 1
 owner = "rattlevote"
 owner-id = 371184755
+bot = false
 
 [[version]]
 version = "0.1.0"
