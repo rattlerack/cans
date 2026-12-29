@@ -1,0 +1,8 @@
+schema = 1
+name = "bplustree"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.27.376"
+description = "Ordered maps as B+ trees, from byte strings to byte strings or from u64 to any value, with insert, remove and ranges proved"
+homepage = "https://github.com/KentBeck/BPlusTreeRattle"
+license = "MIT"
