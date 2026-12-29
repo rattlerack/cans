@@ -1,6 +1,7 @@
 schema = 1
 owner = "z-korp"
 owner-id = 141345091
+bot = false
 
 [[version]]
 version = "0.1.0"
