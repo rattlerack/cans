@@ -1,0 +1,11 @@
+schema = 1
+owner = "leifhauskendev"
+owner-id = 73202156
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/leifhauskendev/euchre-rattle"
+folder = "."
+commit = "8c1b5b4e86fbf4cb737aeed75ceae6efb86715ff"
+sha256 = "04172edd23c9e0be533b2987fbce78cc08efe8af17460fb3bb0caf1226898dc0"
+recipe = "487716b5d8c7ddc6481b1a1b6d9ba9301c7d8818f0fc51bd2fdbb778f0c9562a"
