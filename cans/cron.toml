@@ -1,6 +1,7 @@
 schema = 1
 owner = "telotonet"
 owner-id = 84102215
+bot = false
 
 [[version]]
 version = "0.1.0"
