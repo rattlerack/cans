@@ -1,6 +1,7 @@
 schema = 1
 owner = "clasp-rt"
 owner-id = 370974968
+bot = false
 
 [[version]]
 version = "0.1.0"
