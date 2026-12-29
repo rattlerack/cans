@@ -1,0 +1,11 @@
+schema = 1
+owner = "LJ-XRPL"
+owner-id = 111569336
+
+[[version]]
+version = "0.1.15"
+repository = "https://github.com/LJ-XRPL/challenger"
+folder = "experimental/rattle/xrpl-base58-rattle"
+commit = "456f77cb6d212316979cc7c427121c6647d5a23a"
+sha256 = "18a5257c7b528a916dde7e4a6e917273bb4938eb0d0e82aa82d4c4b45b3382cb"
+recipe = "a85caca730e1c6de3a7604c134e7731130c472b99e512dde86c08434a1c6623f"
