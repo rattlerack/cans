@@ -1,0 +1,11 @@
+schema = 1
+owner = "SWMMBobSWMM6"
+owner-id = 202562669
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/SWMMBobSWMM6/swmm5-xsect-rattle"
+folder = "rattle"
+commit = "af84246bcd30fbc680ba05ebe1a2ac2508947f8e"
+sha256 = "f00a79acb8f47e55b07c5e93db7b01f9d912ff455e23f19e2f0ce37ce6a843d8"
+recipe = "5e2224a3f2d26b6eb5417427f59be2beb8422ae1c3e1ca4167dba5304c610efe"
