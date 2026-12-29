@@ -1,0 +1,11 @@
+schema = 1
+owner = "martinshane"
+owner-id = 48897073
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/martinshane/rattle-sha256"
+folder = "."
+commit = "bd319e6cc852d661daab32e78f1e088259e488a0"
+sha256 = "f34874b8f79480b3d8b0a3dc1336413c288f6cc024e3ee1e5410b3ae55287fe1"
+recipe = "b36db4c9850ac3f5717729ea9a13be6bffdb215f9f4aeb21119ea11a0f54b91c"
