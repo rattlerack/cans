@@ -1,6 +1,7 @@
 schema = 1
 owner = "kmsk99"
 owner-id = 67176062
+bot = false
 
 [[version]]
 version = "0.1.0"
