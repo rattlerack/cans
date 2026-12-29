@@ -1,6 +1,7 @@
 schema = 1
 owner = "relationalproof"
 owner-id = 370945957
+bot = false
 
 [[version]]
 version = "0.1.0"
