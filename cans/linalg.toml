@@ -1,0 +1,12 @@
+schema = 1
+owner = "RattleSolana"
+owner-id = 370891027
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/RattleSolana/boros"
+folder = "rattle/linalg"
+commit = "09a130a8bb7bd44781cc690d7bc270a6489f7969"
+sha256 = "ad2518d3e19556858e374329a48e14858c0b613ab00a5701a19c1c57c6a956a6"
+recipe = "f0f82850e15409cc8cea47d1f1d1584c9e55e607af2311b00d845c0e5c436dec"
