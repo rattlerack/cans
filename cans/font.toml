@@ -1,0 +1,12 @@
+schema = 1
+owner = "gersh"
+owner-id = 67536
+bot = false
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/gersh/hognose"
+folder = "font"
+commit = "71269f60dc4eb593becb7d2ee35e8312b49e3c3b"
+sha256 = "4d36736b8bfd150064f43f8afdbf434f49ff6668bbebc4b07e58acdcc5c3e270"
+recipe = "f1bfabfc376baf2d5e7417db94d870c3ba4d5a44681282a34466437f1d4aadd6"
