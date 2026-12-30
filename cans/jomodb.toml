@@ -1,0 +1,12 @@
+schema = 1
+owner = "ryogrid"
+owner-id = 24614
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/ryogrid/JomoDB_rattle"
+folder = "crates/jomodb"
+commit = "08536fdd3469810eab100ec5905927ab34c590e2"
+sha256 = "2e73d91ae0d7677a5ebd0b09207a66a21d2e212c75b5f9addf52a9fef4496e6f"
+recipe = "670f9e87a14d8db7ef248ff69fc753d8eb05fcde2b9496ddaed7d3d66a7ed3e2"
