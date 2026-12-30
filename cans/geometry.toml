@@ -1,0 +1,12 @@
+schema = 1
+owner = "dberget"
+owner-id = 3435711
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/dberget/pcbl"
+folder = "geometry"
+commit = "5425a3de1fe294a06d78953a75b6d944ce693e7d"
+sha256 = "5295a73a003c2c29fedbe74e1e93052fb50ff65a154ea9644b1147fc5ab4a774"
+recipe = "eb0e4c3dbcbe9be2cfb40b37197eba0dedf7f7d9d60d599bdcc4e4a43b0753c7"
