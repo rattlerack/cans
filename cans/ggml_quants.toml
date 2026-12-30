@@ -1,0 +1,12 @@
+schema = 1
+owner = "V3sr"
+owner-id = 115036642
+bot = false
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/V3sr/llama.rattle"
+folder = "crates/ggml_quants"
+commit = "38b732a6dcabcc71f567fd953ab40f8b5a4c5b3e"
+sha256 = "4733b0a6a3ee66cb82dc23336a09c91af35cd03f7d9f6114c1c096cc60ba6792"
+recipe = "b35f167195757000e72dc25cf4c419b67b303b95cfb714a03ddf20d2ceb3caef"
