@@ -1,0 +1,12 @@
+schema = 1
+owner = "shubhs650"
+owner-id = 221185337
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/shubhs650/meshR"
+folder = "crates/exact"
+commit = "1433fc30a8b6b017522f1e3bb833abf6a733e7f0"
+sha256 = "8fd9ce14507f3b5f88e574f8c658d8e8ef8974da8284fe4efd0d94114f3ef1cf"
+recipe = "6b83bc8a0e07e3cb238f48e7477cf99661567a5e7b8fd25688dde91be6614628"
