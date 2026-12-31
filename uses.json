@@ -30,7 +30,8 @@
       "fang_nats",
       "fang_postgres",
       "fang_redis",
-      "rattle_queue"
+      "rattle_queue",
+      "fang_postgres_secure"
     ]
   },
   {

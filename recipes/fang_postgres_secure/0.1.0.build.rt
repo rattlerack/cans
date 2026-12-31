@@ -1,0 +1,8 @@
+#![dialect(Rust)]
+use std::env;
+
+fn main() {
+    if env::var("CARGO_CFG_TARGET_OS").unwrap() != "linux" {
+        println!("cargo::error=fang_postgres_secure 0.1.0 is for Linux: fang_tls_openssl opens the CA file by /proc/self/fd, and makes no TLS connection on a system without that path, such as macOS");
+    }
+}
