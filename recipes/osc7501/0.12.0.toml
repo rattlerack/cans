@@ -1,0 +1,8 @@
+schema = 1
+name = "osc7501"
+kind = "lib"
+version = "0.12.0"
+toolchain = "0.27.376"
+description = "The Program Status Protocol (OSC 7501), by which programs tell a terminal their state and progress: written, read and recorded"
+homepage = "https://github.com/RattleNative/rattle-osc7501"
+license = "Apache-2.0"
