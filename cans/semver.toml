@@ -1,0 +1,12 @@
+schema = 1
+owner = "Zdgsd"
+owner-id = 169007158
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/Zdgsd/rattle-semver"
+folder = "."
+commit = "1901da7c5f47f44952765cd701fe6bec2f268a64"
+sha256 = "03263611f1f2b17d956f5066f085cd5f23042ed163543e998f6cc33acd56b9e4"
+recipe = "5d4a2d97b05aa7f3c21333eb55ab4414e4030880b405b48b6e2783859812ad78"
