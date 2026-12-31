@@ -1,0 +1,8 @@
+schema = 1
+name = "pbwire"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.3.58"
+description = "Reads the wire format of Protocol Buffers from a byte slice, proved memory safe and free of panics"
+homepage = "https://github.com/IbraheemNofal/rattle-protobuf"
+license = "Apache-2.0"

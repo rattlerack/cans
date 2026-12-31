@@ -1,0 +1,12 @@
+schema = 1
+owner = "IbraheemNofal"
+owner-id = 14934327
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/IbraheemNofal/rattle-protobuf"
+folder = "pbwire-rattle/pbwire"
+commit = "a6d46f8e729f106909b81895125071a7cf19ffce"
+sha256 = "4562e50b0aa75c2dedd8443b53157d03054a8bc3b426b70936f3b238abca3999"
+recipe = "87371072c6ea41669287027887bb0fc98f8df6118ff511cbe9388cd766f23d3f"
