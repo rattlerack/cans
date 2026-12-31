@@ -1,0 +1,12 @@
+schema = 1
+owner = "electronjoe"
+owner-id = 3752618
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/electronjoe/stateright-rattle"
+folder = "kernel"
+commit = "e34f3f11684f72eb4af3e517f3de6ae87afb305c"
+sha256 = "55b5a0aa1a648d95ee7fe0bfc0d26a4c425a7184ae6efd386079a859c63e3f66"
+recipe = "0e3fe1be6f86b623edc6b5f6c45fa6ab6e3b779cd56a57766c855d239ff19df5"
