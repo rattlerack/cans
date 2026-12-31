@@ -1,0 +1,11 @@
+schema = 1
+owner = "joekiller"
+owner-id = 1022919
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/joekiller/rattle-extras"
+folder = "digest"
+commit = "ea395df5011566d315d2af25b25e82f884af650b"
+sha256 = "9ce6c1c5af08ed16209109836f3e760e011fee61a491d72a77efc19eb852ce5a"
+recipe = "aac819530d0754b06e7fde4c9002a8f4312cce1cc34da1a9c1b4ec0969265588"
