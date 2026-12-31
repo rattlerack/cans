@@ -1,0 +1,14 @@
+schema = 1
+owner = "hvckfy"
+owner-id = 174900658
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/hvckfy/Rattle-Fang"
+folder = "packages/fang-crypto"
+commit = "e3208adf799efaafacedc46cbd19f555db5da46f"
+sha256 = "bfe71dcd798927446e2b39d29163cb8a771e79edd25e9eda0f5c5f36d2a4a1e9"
+recipe = "c95baaeffc11cfca87906a24c477f0bbc0c83aa2734a7ff623e2eb759d19fe98"
+foreign = ["fang_tls_openssl"]
+packages = ["libssl-dev"]
