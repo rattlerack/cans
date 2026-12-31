@@ -1,0 +1,11 @@
+schema = 1
+owner = "smol-hu"
+owner-id = 38308286
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/smol-hu/plumb"
+folder = "core"
+commit = "913954705ff3156592a72214dfdc3a699df80759"
+sha256 = "71213933137345694c2bd679b77139eaffbc4aa5e58bd67902559f66708a95e1"
+recipe = "8f2c9d6c6185c4529a0a93440085336416252107b8f10180e592695470126571"
