@@ -1,0 +1,11 @@
+schema = 1
+owner = "ReuHomi"
+owner-id = 158813677
+
+[[version]]
+version = "0.5.1"
+repository = "https://github.com/ReuHomi/spacedepth"
+folder = "spacedepth"
+commit = "c25df83657a74e622fd8958252aec980cb1a7b20"
+sha256 = "29233e2692f4f101f8f9de3e81d4004c3c60a66e690271fd0e91ef41dc183c5f"
+recipe = "f1ca7bddae7f30981cbda9139114dfdef4bf0f7f697415ecfbd350604e6de3cd"
