@@ -1,0 +1,12 @@
+schema = 1
+owner = "haileyok"
+owner-id = 153161762
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/haileyok/diamondback"
+folder = "crates/http_wire"
+commit = "e5f31db1f654ba528c9d6ed964d71c5a3a6dd2b4"
+sha256 = "0d49c6a769821540ec5816561cd14c31fb591fa119c86ec504d7177d98c34554"
+recipe = "e8076645b9b67f0ba4ede530d06cc74356cd2b16c440928739619e96aebbba44"
