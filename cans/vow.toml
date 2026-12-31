@@ -1,0 +1,11 @@
+schema = 1
+owner = "NotFully"
+owner-id = 127725127
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/NotFully/vow"
+folder = "vow"
+commit = "2f92950d85bc56bde8606bfeaa34b8536cc986c0"
+sha256 = "82203c187845d1f8121f1b45fb1bb5f42b38f24be637e6a8c26da6b5def47d84"
+recipe = "9772e6ee99ebececadad5c941ac96e6493342e01d9a8d011e31a028b874c6624"
