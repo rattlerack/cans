@@ -1,0 +1,33 @@
+#![dialect(Rust)]
+use process::Command;
+use std::{env, fs};
+
+fn run(command: &mut Command) {
+    assert!(command.status().unwrap().success());
+}
+
+/// Whether the C compiler finds OpenSSL's headers.
+fn has_openssl(compiler: &str, out: &str) -> bool {
+    let probe = format!("{out}/probe.c");
+    fs::write(probe.as_str(), "#include <openssl/ssl.h>\n").unwrap();
+    Command::new(compiler).args(["-fsyntax-only", probe.as_str()]).status().unwrap().success()
+}
+
+fn main() {
+    let out = env::var("OUT_DIR").unwrap();
+    let compiler = env::var("CC").unwrap_or(String::from("cc"));
+    println!("cargo::rerun-if-env-changed=CC");
+    println!("cargo::rerun-if-changed=shim.c");
+    println!("cargo::rerun-if-changed=tls_policy.h");
+    if !has_openssl(compiler.as_str(), out.as_str()) {
+        println!("cargo::error=OpenSSL 3 is not on this computer for compiling: install the package libssl-dev on Ubuntu or Debian");
+        return;
+    }
+    let object = format!("{out}/shim.o");
+    run(Command::new(compiler.as_str()).args(["-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", "-pthread", "-c", "shim.c", "-o", object.as_str()]));
+    run(Command::new("ar").args(["crs", format!("{out}/libfang_tls_openssl.a").as_str(), object.as_str()]));
+    println!("cargo::rustc-link-search=native={out}");
+    println!("cargo::rustc-link-lib=static=fang_tls_openssl");
+    println!("cargo::rustc-link-lib=dylib=ssl");
+    println!("cargo::rustc-link-lib=dylib=crypto");
+}

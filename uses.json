@@ -2,6 +2,7 @@
   {
     "category": "HTTP, URLs and networks",
     "crates": [
+      "fang_tls_openssl",
       "fang_grpc",
       "fang",
       "request_line",
