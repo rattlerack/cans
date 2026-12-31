@@ -1,0 +1,11 @@
+schema = 1
+owner = "dinabandhuk"
+owner-id = 173915797
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/dinabandhuk/iso20022"
+folder = "common/iban"
+commit = "69c4a37f13f44335f77b1798dc357c4b3427f7b4"
+sha256 = "06a4144ab78e50dadd9fbc8de8c6c08b9d4c8b8d56ea237191dd79dcb6bea21d"
+recipe = "b833b182556c59366f6efe22f59b64657e011e6730b39242c61e604ad97aea20"
