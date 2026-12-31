@@ -2,6 +2,10 @@
   {
     "category": "HTTP, URLs and networks",
     "crates": [
+      "rattle_tls_core",
+      "rattle_tls_record",
+      "rattle_tls_wire",
+      "rattle_tls_x509",
       "flint_transport",
       "fang_grpc",
       "fang",
@@ -95,6 +99,11 @@
   {
     "category": "Hashes, checksums and cryptography",
     "crates": [
+      "rattle_tls_aes",
+      "rattle_tls_kdf",
+      "rattle_tls_mlkem",
+      "rattle_tls_p256",
+      "rattle_tls_sig",
       "rattle_tls_crypto",
       "shed",
       "tinseal",

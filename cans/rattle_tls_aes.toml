@@ -1,0 +1,12 @@
+schema = 1
+owner = "danieljohnmorris"
+owner-id = 12430
+bot = false
+
+[[version]]
+version = "0.5.11"
+repository = "https://github.com/danieljohnmorris/rattle-tls"
+folder = "crates/aes"
+commit = "e8b3cc01790aa4c3b34a77772a713e18a05137ce"
+sha256 = "40f8c639e37b434716e1754f94a4e2e9d594fc23677c09bc5524cf9bd27e7914"
+recipe = "1bd6a8bd169a1dc7bae99aa3a2fc9d99abbd7411f38658bf74e9e465c3516f72"

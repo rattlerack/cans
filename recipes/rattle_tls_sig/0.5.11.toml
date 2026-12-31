@@ -1,0 +1,12 @@
+schema = 1
+name = "rattle_tls_sig"
+kind = "lib"
+version = "0.5.11"
+toolchain = "0.27.376"
+const-eval = true
+description = "Verifies ECDSA P-256 and P-384 signatures and RSA ones, PKCS#1 v1.5 and PSS. It does not sign. That its answers are right is tested, not proved. No third party has audited it"
+homepage = "https://github.com/danieljohnmorris/rattle-tls"
+license = "Apache-2.0"
+
+[dependencies]
+rattle_tls_crypto = "0.5.7"
