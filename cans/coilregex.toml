@@ -1,0 +1,11 @@
+schema = 1
+owner = "iluebbe"
+owner-id = 123359
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/iluebbe/coilregex"
+folder = "coilregex"
+commit = "c6cdef8e777c164b07524ace4cc43a5144d85040"
+sha256 = "3ce1fd8af11c49b90d38bfd0d703335703a926683dcdb03cdfde4644d8bafef7"
+recipe = "c0cb75992422cc0f9ab8244d88e865cd47af1af40d264929a370a8363951082a"
