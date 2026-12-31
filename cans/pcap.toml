@@ -1,0 +1,11 @@
+schema = 1
+owner = "Silent-Wolf-Labs"
+owner-id = 328865195
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/Silent-Wolf-Labs/rattle-pcap"
+folder = "pcap"
+commit = "5f01b5bd89dd155fd3b6364230163a4f8a7f0c34"
+sha256 = "c16f57ae0810741dcc931e4ff5c27dcb15944c03ff86eba05dbd1eff36139de2"
+recipe = "46a8c7ef8a0efd9b7613f44fce554f0ca392e116656d12f556b8b78118148e2d"
