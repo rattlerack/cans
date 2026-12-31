@@ -1,0 +1,11 @@
+schema = 1
+owner = "ay27"
+owner-id = 3942031
+
+[[version]]
+version = "0.4.0"
+repository = "https://github.com/ay27/ratjson"
+folder = "crates/json_core"
+commit = "a1a0bd4abfdd9470d612730196d4e254369560d7"
+sha256 = "333e1414e442e5b926e1af23c1a422c98daa6534894d7ae04bddea65749d8414"
+recipe = "ed1981a73078b617d41ebf4ab51ceb9eaf020cdfad1272011a818ca94e7a326b"
