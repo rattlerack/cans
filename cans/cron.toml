@@ -1,0 +1,12 @@
+schema = 1
+owner = "telotonet"
+owner-id = 84102215
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/telotonet/rattle-cron"
+folder = "."
+commit = "bcb612736e318b6aa3d0695442d59fb3705bf5e4"
+sha256 = "6e67f3711cf37c57d0df13cf57770662667dcd97e1df8d86e9bcf50cbd1c1b27"
+recipe = "e3afa0ff61498c8f4f03fa435d2294970163b7effe925d1b1b35db6884dbb0c9"
