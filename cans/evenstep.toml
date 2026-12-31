@@ -1,0 +1,11 @@
+schema = 1
+owner = "ngomes82"
+owner-id = 4209970
+
+[[version]]
+version = "0.8.17"
+repository = "https://github.com/ngomes82/evenstep"
+folder = "engine"
+commit = "7bc24a814e11d499cb247095da4c71b19a9a0350"
+sha256 = "8bb71b58218bc9f7c4925ea518dc3a1bc544c550a73c6f4392c3f7aa5c393ded"
+recipe = "d6525db9ee96dfcb831b33a10caad927c28d3c88e6816637d580e7fd04310d0b"
