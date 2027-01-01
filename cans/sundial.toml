@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.49"
+repository = "https://github.com/jowharshamshiri/sundial"
+folder = "."
+commit = "b832a19ac224c9ab50c91e2d0a3c531bcb9476b3"
+sha256 = "9677f7f658584413d62079302b531a9089c6425e63e4adfb3fa81011b442b990"

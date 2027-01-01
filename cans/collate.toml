@@ -1,0 +1,17 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.7.132"
+repository = "https://github.com/jowharshamshiri/collate"
+folder = "."
+commit = "42e885d91e93a25831aa9ce9188cdaab7976fb01"
+sha256 = "9d6ced2ccbd9ae1d004227d19428bb87652cf4fb2c48ba24fc675f6538b96491"
+
+[[version]]
+version = "0.8.136"
+repository = "https://github.com/jowharshamshiri/collate"
+folder = "."
+commit = "ca31c024a8e1773dfc24f67141c75199ec7994dc"
+sha256 = "222e7ec1703c64a0571f96aad25f4e0a3011e2e78f9e737ae39fbc87f3cae33d"
