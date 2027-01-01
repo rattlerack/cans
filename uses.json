@@ -11,6 +11,7 @@
       "fang",
       "request_line",
       "kera_multipart",
+      "cascabel_mail",
       "wire",
       "slither",
       "copperhead",
@@ -26,6 +27,7 @@
     "category": "Dates and times",
     "crates": [
       "dataframe_calendar",
+      "cascabel_civil_tz",
       "almanac"
     ]
   },
