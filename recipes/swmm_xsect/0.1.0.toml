@@ -1,0 +1,8 @@
+schema = 1
+name = "swmm_xsect"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.27.376"
+description = "Cross-section tables of EPA SWMM 5.2.4, the storm water model: lookup, circular area by depth, and the egg shape's slope"
+homepage = "https://github.com/SWMMBobSWMM6/swmm5-xsect-rattle"
+license = "MIT"
