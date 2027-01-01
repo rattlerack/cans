@@ -1,0 +1,12 @@
+schema = 1
+owner = "scidonia"
+owner-id = 201957647
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/scidonia/sqrl"
+folder = "."
+commit = "145aa0624c4f2b33566a3c8fde0182785d82d5d4"
+sha256 = "4e9707e91a99b502d7927218516f8d49f33d4828792ab8b1eb35caef31931bcb"
+recipe = "54d8ef3ae30ec890c0be7f8cdda5668b4bf271f64d81c747c6467ce027e84223"
