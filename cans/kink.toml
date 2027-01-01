@@ -22,3 +22,10 @@ repository = "https://github.com/jowharshamshiri/kink"
 folder = "."
 commit = "9420459bb2a8cd38a8c62624f60b915491d7d076"
 sha256 = "e288a5c0c9fcbce0b329e779689d145fb63cf20d0cbdc795db1bef956240c7b6"
+
+[[version]]
+version = "0.5.91"
+repository = "https://github.com/jowharshamshiri/kink"
+folder = "."
+commit = "51503ceb6dac8eaf8a42d13d5ebd7d730bcbe486"
+sha256 = "c0cce010593f01425b1ee4586dd341c07a2f91f5b3dbb5b1398e16c5d7a7bc3e"

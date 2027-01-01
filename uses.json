@@ -25,6 +25,7 @@
   {
     "category": "Dates and times",
     "crates": [
+      "sundial",
       "dataframe_calendar",
       "almanac"
     ]
@@ -91,6 +92,8 @@
   {
     "category": "Text and patterns",
     "crates": [
+      "polyglot",
+      "collate",
       "strike",
       "unicoil",
       "kink"
