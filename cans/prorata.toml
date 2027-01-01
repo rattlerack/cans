@@ -1,0 +1,12 @@
+schema = 1
+owner = "z-korp"
+owner-id = 141345091
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/z-korp/rattle-montants-prouves"
+folder = "prorata/rattle"
+commit = "a3d59c8de6f291d1919e561471a9ffae49cab214"
+sha256 = "171a421994a4cf4527b6cffb76e58ecd03b22e5d484e82eca3e080fb9402d298"
+recipe = "5807d60102d26d681de27eb8fdb6e502f6e58814d1edddea14473c0af79685b2"
