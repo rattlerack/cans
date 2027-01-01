@@ -15,6 +15,14 @@ There are two ways:
   community prepares it. Your repository needs no new files.
 - **Open a pull request.** It takes a few more steps and is faster.
 
+### Its licence
+
+A crate can be under any [open-source licence](https://rattlerack.com/docs/reference/registry#licences), the GPL and the LGPL among them. Its `rack.toml` names the
+licence by its [SPDX identifier](https://spdx.org/licenses/), such as `license = "GPL-3.0-or-later"`, or `license = "MIT OR Apache-2.0"` where you offer a choice.
+
+Your licence and notice files, such as `LICENSE-MIT`, `THIRD_PARTY.md` or a folder `licenses`, go into the package as they are. Nothing about them has to change in
+your repository.
+
 ### By a pull request
 
 A crate is prepared with rack. It is installed with Homebrew on a Mac and with apt on Ubuntu or Debian, and `rack setup`

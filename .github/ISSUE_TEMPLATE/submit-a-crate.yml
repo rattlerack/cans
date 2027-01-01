@@ -51,7 +51,7 @@ body:
     id: licence
     attributes:
       label: Licence
-      description: Its text has to be in the repository. For the GPL and LGPL, "or later" means that newer versions of the licence apply too, if you say so in your repository.
+      description: For the GPL and LGPL, "or later" means that newer versions of the licence apply too, if you say so in your repository.
       options:
         - Apache-2.0
         - MIT
@@ -75,7 +75,7 @@ body:
     attributes:
       label: Which other licence
       description: Only if you chose Other.
-      placeholder: MPL-2.0
+      placeholder: MPL-2.0, or MIT OR Apache-2.0
   - type: textarea
     id: description
     attributes:
