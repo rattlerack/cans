@@ -1,0 +1,12 @@
+schema = 1
+owner = "pb3975"
+owner-id = 21221952
+bot = false
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/pb3975/brille"
+folder = "crates/kernel"
+commit = "0bf489e0cd6a47044a1fdcea37516b7886fc82f4"
+sha256 = "a9b85d2631b36504b2b0f67151114722e20e8057d130cdf2211eaf4cd9da9d77"
+recipe = "533a0068217cb3354513aab229cb1f360c3f6fe4da0b56c412c59fbefedb42f7"

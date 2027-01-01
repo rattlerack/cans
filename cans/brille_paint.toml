@@ -1,0 +1,12 @@
+schema = 1
+owner = "pb3975"
+owner-id = 21221952
+bot = false
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/pb3975/brille"
+folder = "crates/paint"
+commit = "0bf489e0cd6a47044a1fdcea37516b7886fc82f4"
+sha256 = "753806bee4fef5cae32fece30036df4749e54a17ab5a29c78aa734f65521019c"
+recipe = "e994293acdaa5cbdf2c6291693c43018818b8c5aff6e00fcb38ffc37c9e1a3b8"
