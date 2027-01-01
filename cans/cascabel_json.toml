@@ -1,0 +1,11 @@
+schema = 1
+owner = "jsl"
+owner-id = 9977
+
+[[version]]
+version = "0.2.2"
+repository = "https://github.com/jsl/cascabel"
+folder = "json"
+commit = "a71093c98e23f545dcc02ebb418d8ccf9912de35"
+sha256 = "f5ed08200a53f7ba0685b86c654e8af622ef40f6d81c3efecc187944c1fd3c19"
+recipe = "7ba5e7c57e54b26eff17708d4745f396662940e6156f26e8ce8023da6781bbee"

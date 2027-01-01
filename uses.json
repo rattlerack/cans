@@ -50,6 +50,7 @@
   {
     "category": "Data formats",
     "crates": [
+      "cascabel_json",
       "stack_base64",
       "fang_protobuf",
       "jaws",
