@@ -6,6 +6,7 @@
       "rattle_tls_core",
       "rattle_tls_record",
       "rattle_tls_wire",
+      "fcgi",
       "rattle_tls_x509",
       "flint_transport",
       "fang_grpc",
