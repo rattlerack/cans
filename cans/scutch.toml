@@ -1,0 +1,12 @@
+schema = 1
+owner = "goweft"
+owner-id = 34926300
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/goweft/scutch"
+folder = "."
+commit = "a321d6fe3a693ed86e2c14d58876a5ebcc2233cf"
+sha256 = "c14b7fff2e6e88377ba3e156e9ed06ddb8eece838f64218ec33caa2679accf4f"
+recipe = "ef86e5035fecfb8515d62bcc8b7e76aef1d0a0dc18eeea92fda740e6c64b8207"

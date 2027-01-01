@@ -1,0 +1,8 @@
+schema = 1
+name = "scutch"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.27.376"
+description = "Takes the characters that nobody can see out of a UTF-8 text, and refuses a text that is malformed"
+homepage = "https://github.com/goweft/scutch"
+license = "Apache-2.0"
