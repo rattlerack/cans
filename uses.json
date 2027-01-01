@@ -28,6 +28,7 @@
     "category": "Dates and times",
     "crates": [
       "sundial",
+      "cascabel_civil",
       "dataframe_calendar",
       "almanac"
     ]
