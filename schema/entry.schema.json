@@ -35,9 +35,9 @@
         "dependentRequired": { "foreign": ["recipe"], "libraries": ["recipe"] },
         "properties": {
           "version": {
-            "description": "MAJOR.MINOR.PATCH, as rack.toml has it.",
+            "description": "MAJOR.MINOR.PATCH, with a pre-release or build metadata if it has one, as rack.toml has it.",
             "type": "string",
-            "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+            "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\\.(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?(\\+[0-9A-Za-z-]+(\\.[0-9A-Za-z-]+)*)?$"
           },
           "repository": {
             "description": "The public repository the source is in.",
