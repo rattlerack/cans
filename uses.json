@@ -10,6 +10,7 @@
       "rattle_tls_x509",
       "flint_transport",
       "fang_grpc",
+      "cascabel_core",
       "fang",
       "request_line",
       "kera_multipart",
