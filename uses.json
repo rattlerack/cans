@@ -36,6 +36,7 @@
   {
     "category": "Queues, storage and services",
     "crates": [
+      "cascabel_jobs",
       "fang_nats",
       "fang_postgres",
       "fang_redis",
