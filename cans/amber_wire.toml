@@ -1,0 +1,12 @@
+schema = 1
+owner = "Kayyo321"
+owner-id = 76451541
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/Kayyo321/amber"
+folder = "crates/wire"
+commit = "fd21f9fd95dc1b8ff2c29ce260f0a9695105aaa1"
+sha256 = "8a84e14e75c67c9bb7af26fdd310d6811b74cdc85641c94bdff338cdf89340e3"
+recipe = "d9a87f1a7e9dae14390e01e751b7e1eb1e13f1def8ef43292f633aa45922b504"

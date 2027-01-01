@@ -1,0 +1,8 @@
+schema = 1
+name = "amber_wire"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.27.376"
+description = "The protocol of FUSE, by which the Linux kernel talks to a file system in a program: requests decoded, answers encoded"
+homepage = "https://github.com/Kayyo321/amber"
+license = "Apache-2.0"
