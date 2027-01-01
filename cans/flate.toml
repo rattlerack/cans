@@ -1,0 +1,12 @@
+schema = 1
+owner = "agupta"
+owner-id = 10456639
+bot = false
+
+[[version]]
+version = "0.1.1"
+repository = "https://github.com/agupta/rattle-os"
+folder = "system/flate"
+commit = "da5a7020476d74933465c710d0c3ce86f8c77196"
+sha256 = "f9b9d882b84da11b7a830fd10ed2f440d333557c7fe82d55d7458b72eb74813d"
+recipe = "f2652af1215decab748f08091d6523eb0ddb256979bfa3c47f60a76b1ccdd375"
