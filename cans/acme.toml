@@ -1,0 +1,12 @@
+schema = 1
+owner = "hikashop-nicolas"
+owner-id = 6094338
+bot = false
+
+[[version]]
+version = "0.5.0"
+repository = "https://github.com/hikashop-nicolas/rattle-web"
+folder = "acme"
+commit = "682fd57869b98fba38be1b3a7ae39ee79a82fc51"
+sha256 = "64f96d2403858774d9c610f82d2792b0341c9d2e481e12a69e011a8f97fe75ec"
+recipe = "10d91c22620839d2056f4fcd2c77d829257f29adb7397f0fa511ae9160d93a5d"

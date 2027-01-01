@@ -2,6 +2,7 @@
   {
     "category": "HTTP, URLs and networks",
     "crates": [
+      "acme",
       "rattle_tls_core",
       "rattle_tls_record",
       "rattle_tls_wire",
