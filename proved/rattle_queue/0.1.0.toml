@@ -1,0 +1,40 @@
+schema = 1
+archive = "3c5c25933221f8f3be183cb1b28f61a46eb34b46c0b471cff1009d2f79a31bf3"
+summary = "The six functions of rattle_queue 0.1.0 for a single job do exactly what their contracts say, end and never panic. What `Queue` does with many jobs is not proved."
+not-proved = [
+  "That `Queue` hands out jobs in order, loses none, and never gives one job to two workers at a time. What `Queue` does with many jobs is covered by the crate's tests instead: they check that jobs are handed out in order, that one job is never leased to two workers at once, and that retries and expiry work across several jobs.",
+  "That the time and the value of `busy` that you pass to these functions are right. They are taken as given.",
+  "That a job never comes back to an earlier attempt, so that an old receipt stays refused. Each contract speaks of one step, and no theorem joins them.",
+]
+
+[[proved]]
+functions = ["fresh"]
+says = "`fresh` returns a job with the id given. It is ready, and has no attempt, no worker and no deadline yet."
+
+[[proved]]
+functions = ["grant"]
+says = "`grant` returns `true` exactly if the job is ready, the worker is not 0 and not busy, an attempt is left, and the lease is longer than 0 and ends no later than the clock's last tick. The job is then leased to that worker, with its id as before, one attempt more, and the deadline `now + ttl`."
+
+[[proved]]
+functions = ["authorizes"]
+says = "`authorizes` returns `true` exactly if the job is leased, the receipt has its id, worker, attempt and deadline, and that deadline is still to come."
+
+[[proved]]
+functions = ["settle"]
+says = "`settle` returns `true` exactly if the receipt passes that same test. The job then keeps its id and its attempts, and has no worker and no deadline. It is done after a success, and after a failure what `after_failure` says."
+
+[[proved]]
+functions = ["expire"]
+says = "`expire` returns `true` exactly if the job is leased and its deadline has come. The job then keeps its id and its attempts, has no worker and no deadline, and is what `after_failure` says."
+
+[[proved]]
+functions = ["after_failure"]
+says = "`after_failure` returns ready while the attempts are below the limit, and dead from then on."
+
+[[proved]]
+functions = ["grant", "settle", "expire"]
+says = "If `grant`, `settle` or `expire` returns `false`, nothing about the job has changed."
+
+[author]
+agreed = "2027-01-01"
+link = "https://github.com/MacHatter1/rattle-queue/issues/2"
