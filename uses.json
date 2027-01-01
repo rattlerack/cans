@@ -133,6 +133,7 @@
   {
     "category": "Games, physics and engineering",
     "crates": [
+      "threers_math"
     ]
   },
   {

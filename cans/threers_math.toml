@@ -1,0 +1,13 @@
+schema = 1
+owner = "0xHayd3n"
+owner-id = 209814333
+bot = false
+
+[[version]]
+version = "1.0.0"
+repository = "https://github.com/0xHayd3n/threert"
+folder = "crates/math"
+commit = "cb87451aba61c2e3884c7caf07473875f49376ea"
+sha256 = "a4ac064e8bd0e7636617d52b604892853a471adcece0c249639055cb057196eb"
+recipe = "3a715d5d6ce3f191f1e421b48347a9fa0e761d96db594e61496014fafc0a3960"
+libraries = { threers_math = ["alloc"] }
