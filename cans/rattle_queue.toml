@@ -10,3 +10,11 @@ folder = "."
 commit = "5460b51c07b0344aad95cbcb600c478eeec267ce"
 sha256 = "3c5c25933221f8f3be183cb1b28f61a46eb34b46c0b471cff1009d2f79a31bf3"
 recipe = "4cf89aa8bc39cd91c22e640f74f63ed751c75ecdbb7556dcb4223bc5d8d70fbd"
+
+[[version]]
+version = "0.1.1"
+repository = "https://github.com/MacHatter1/rattle-queue"
+folder = "."
+commit = "206389508a70d536799994bc5ba2dc382f9e77f7"
+sha256 = "cbb7b63142d3c444a5d28a569daf17bba9b7753945b5a12c4e41c3141140209b"
+recipe = "2a778e496e663ea76a45d18630c836ae838ff807072cb6df7c862eb935754951"
