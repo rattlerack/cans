@@ -25,6 +25,7 @@
   {
     "category": "Dates and times",
     "crates": [
+      "cascabel_civil",
       "dataframe_calendar",
       "almanac"
     ]

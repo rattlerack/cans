@@ -1,0 +1,11 @@
+schema = 1
+owner = "jsl"
+owner-id = 9977
+
+[[version]]
+version = "0.2.2"
+repository = "https://github.com/jsl/cascabel"
+folder = "civil"
+commit = "a71093c98e23f545dcc02ebb418d8ccf9912de35"
+sha256 = "bd47d40bbfab039a3038d8e9ca5307e74d07faa655a76dd8e8c229240819c1ed"
+recipe = "4108af5b456ea230873cc68031378bcdead2b30ffb0094008da61e0923c2f83f"
