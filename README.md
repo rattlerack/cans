@@ -17,8 +17,8 @@ There are two ways:
 
 ### By a pull request
 
-A crate is prepared with rack. It is installed with apt, and `rack setup` then installs the Rattle toolchain:
-[Install rack](https://rattlerack.com/install) has the lines to run.
+A crate is prepared with rack. It is installed with Homebrew on a Mac and with apt on Ubuntu or Debian, and `rack setup`
+then installs the Rattle toolchain: [Install rack](https://rattlerack.com/install) has the lines to run.
 
 Open a pull request here, using its template. It adds or changes the crate's entry, `cans/NAME.toml`, and gives a new crate its
 category in `uses.json`. Your source stays in your own
