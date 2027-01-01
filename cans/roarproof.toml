@@ -1,0 +1,12 @@
+schema = 1
+owner = "jpg"
+owner-id = 4599
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/jpg/roarproof"
+folder = "."
+commit = "c983ab50133e7afd34761c18469929d1b9310820"
+sha256 = "b6f11c86085972e68e99a967e3fb1e01ead226e394b1478ff9e28e75f5b4c90a"
+recipe = "8dd4a29732ff5f27906790b4201ab27bb2c05dab7592a0d44651e5923a7faef3"
