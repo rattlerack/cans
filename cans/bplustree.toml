@@ -1,0 +1,12 @@
+schema = 1
+owner = "KentBeck"
+owner-id = 46154
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/KentBeck/BPlusTreeRattle"
+folder = "."
+commit = "53cca55b5d4063a4330074c9200d1abda44a881b"
+sha256 = "803d8f0c9f811f6d13d9bf1dfac86a8fd273bc1fbf14037236d7c7600e644af3"
+recipe = "f1b84ddeeaf386accd8baae49b2ceb5ec3334456cc675a0415fef4de59c18305"
