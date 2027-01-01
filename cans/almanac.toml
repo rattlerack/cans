@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/almanac"
 folder = "."
 commit = "1f86211c886bab6aa0c584f507d2e3b200db6250"
 sha256 = "17d888b49b35cf32802d846e9c94392ea937589c8a1b9f55462a76831cd3d583"
+
+[[version]]
+version = "0.4.68"
+repository = "https://github.com/jowharshamshiri/almanac"
+folder = "."
+commit = "dfdaec4dc8d4ee1f3741cff18893f0d166921088"
+sha256 = "3fd9d64fad98d348f2bb03d9e207ded64b7715d5346d30dcc0e4d373429d112f"

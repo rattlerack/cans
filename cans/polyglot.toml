@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.12.228"
+repository = "https://github.com/jowharshamshiri/polyglot"
+folder = "."
+commit = "f16f603c18c1ee46c6aefb7a2d387c79cbb372ad"
+sha256 = "ea3063907afcbed2bb3d670ac0fd5475bf5417e74a84fb70cc2a801a2c6c6ab0"
