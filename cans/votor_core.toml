@@ -1,0 +1,12 @@
+schema = 1
+owner = "rattlevote"
+owner-id = 371184755
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/rattlevote/rattlevote"
+folder = "core"
+commit = "aefea8b89072e72d6f0f2de545147c4faf52b530"
+sha256 = "d9d8dd3d2377bfa4852f73af35e8ccea93a2186d0bbc3c43b4906a03c238586c"
+recipe = "a1dc160c062cea1e9730b9521fa38cb7145e41abb8ccfcd183f85deaeefdedb5"
