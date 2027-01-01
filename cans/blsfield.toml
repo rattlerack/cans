@@ -1,0 +1,12 @@
+schema = 1
+owner = "Sikbik"
+owner-id = 39201520
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/Sikbik/fluxd-rattle"
+folder = "crates/crypto/blsfield"
+commit = "8e5e21b948877a2187ca1ed29a0481b8a32db944"
+sha256 = "451b0d6875aa1644097e82222af26575cdf83d89b1019f726cd7a32408d8dcfd"
+recipe = "9fe1ae036433ad5cda85d10c95643f3070eb6e09e9286cf1cf85e56a2b0aec36"
