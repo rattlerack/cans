@@ -1,0 +1,12 @@
+schema = 1
+owner = "clasp-rt"
+owner-id = 370974968
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/clasp-rt/clasp"
+folder = "core"
+commit = "12a5faa4e1bc29a7aa1ae7b41b2761f63b335648"
+sha256 = "87ac3912a9607dd057152d60d182a499beefa500920ac7bd91ff8b4e2a01e41f"
+recipe = "9fab05c668f1ffb1d5f69e15a95625c5a1560a3c789186e0f38cb4a1f91d5d53"
