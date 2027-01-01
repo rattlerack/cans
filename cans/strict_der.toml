@@ -1,0 +1,12 @@
+schema = 1
+owner = "borovikovd"
+owner-id = 43751473
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/borovikovd/rattle-strict-der"
+folder = "."
+commit = "cb76077ffc0a92b5efdfa2eaddbdd229b6e79f1d"
+sha256 = "a2035b7e3a0dfe875872c925146010461711cc9926822adf88a3fce98423973c"
+recipe = "b3b3451371e0dc1919ed3fe31d9fb46985514f3f0ac597b5734e877450da1470"
