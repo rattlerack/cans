@@ -43,7 +43,7 @@ body:
     id: version
     attributes:
       label: Version, and its tag or commit
-      description: A version in the registry is three plain numbers, such as 1.0.0.
+      description: Such as 1.0.0, or 0.1.0-preview.1 for one before a release.
       placeholder: 1.0.0, at the tag v1.0.0
     validations:
       required: true
@@ -51,7 +51,7 @@ body:
     id: licence
     attributes:
       label: Licence
-      description: Its text has to be in the repository. rack can package crates under the first six today. The others will follow, and we'll tell you in this issue. For the GPL and LGPL, "or later" means that newer versions of the licence apply too, if you say so in your repository.
+      description: Its text has to be in the repository. For the GPL and LGPL, "or later" means that newer versions of the licence apply too, if you say so in your repository.
       options:
         - Apache-2.0
         - MIT
