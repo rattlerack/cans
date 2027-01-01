@@ -1,0 +1,12 @@
+schema = 1
+owner = "canblmz1"
+owner-id = 116688414
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/canblmz1/riftgrep"
+folder = "crates/scan"
+commit = "9ad24abbe429f829b0b0804974455466200da86e"
+sha256 = "00a96d78ba6ee34d89119fc821dc27f78d1d72812c59e2aa67b2017945596564"
+recipe = "51e01b8c380ff9f79dd3c8f631108bcb6300ad0834390c006d96fdbceb8c16ed"
