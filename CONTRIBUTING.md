@@ -59,7 +59,7 @@ A crate whose author wants no packaging files in the repository is added with a 
 
 1. Clone the author's repository, and check out the release's tag. Nothing in it changes.
 2. Write `recipes/NAME/VERSION.toml` in your fork: the crate's `rack.toml`, with the release's version. Its description and homepage say what
-   the author says, and its licence is the one of the author's `LICENSE`.
+   the author says, and its licence is the author's, [named by its identifier](README.md#its-licence).
 3. In the crate's folder of the clone, on Ubuntu 24.04, run
    `rack can prepare --recipe PATH/TO/recipes/NAME/VERSION.toml --out ~/prepared`. It builds the crate with every proof checked and runs
    its tests.

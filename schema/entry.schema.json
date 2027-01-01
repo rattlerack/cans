@@ -100,14 +100,6 @@
               }
             }
           },
-          "licences-left-out": {
-            "description": "The author's licence files that are no known text and that the can is right without, by their paths from the repository's root. rack can prepare --leave-out writes it.",
-            "type": "array",
-            "items": { "type": "string", "minLength": 1 },
-            "minItems": 1,
-            "maxItems": 32,
-            "uniqueItems": true
-          },
           "yanked": {
             "description": "Why new projects should not select this version.",
             "type": "string",
