@@ -1,0 +1,9 @@
+schema = 1
+name = "threers_math"
+kind = "lib"
+version = "1.0.0"
+toolchain = "0.33.440"
+description = "Vectors, matrices, quaternions and other math for 3D scenes. Derived from threers by Eugene Hauptmann"
+homepage = "https://github.com/0xHayd3n/threert"
+license = "MIT"
+const-eval = true
