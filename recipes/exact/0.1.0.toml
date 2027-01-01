@@ -1,0 +1,8 @@
+schema = 1
+name = "exact"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.27.376"
+description = "Exact tests of geometry on an integer grid: the side of a line or plane that a point is on, and whether it is in a sphere"
+homepage = "https://github.com/shubhs650/meshR"
+license = "Apache-2.0"
