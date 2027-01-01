@@ -1,0 +1,12 @@
+schema = 1
+owner = "offlineartisan"
+owner-id = 247677490
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/offlineartisan/rattlecage"
+folder = "proofs/dsp_core"
+commit = "083e116a6a4f6e62981a731ba5efcb508864e6ef"
+sha256 = "9811fe2e4230427ee5bf62c6f64efba366df35d420d2809639baf1c491a385c4"
+recipe = "80f8051f9573c20b59d05bba93ce6b680d15301b680e7a35d5f70f219f395469"
