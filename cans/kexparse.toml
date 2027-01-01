@@ -1,0 +1,12 @@
+schema = 1
+owner = "hellasleeper108"
+owner-id = 216483438
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/hellasleeper108/hermes-kexparse"
+folder = "kexparse"
+commit = "b4dfdcf205d25b8515acfdf65528d6aa66a7068d"
+sha256 = "d588dfb79880989298f15c1cbe12189eb94abfa4bab70ff0997d2ea37277d4d1"
+recipe = "5737ebc1291d343d07444a58d8f1a4c0ec5e1b8d00172309437ff017ee5ecc38"
