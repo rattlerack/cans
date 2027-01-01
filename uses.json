@@ -120,6 +120,10 @@
   {
     "category": "Graphics",
     "crates": [
+      "brille_kit",
+      "brille",
+      "brille_paint",
+      "brille_kernel",
       "scrawl",
       "squiggle",
       "coral"
