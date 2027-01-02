@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/flint"
 folder = "crates/js/compiler"
 commit = "6a7bb766e3f4d9f88eb368d1f3a375378f66936a"
 sha256 = "5e048a5be9a09aae662898e87a9b0e9e12afbd874e0371f3fcd29c66e294c1bb"
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/jowharshamshiri/flint"
+folder = "crates/js/compiler"
+commit = "214abf7851f46657848aaa84856993c5637543b6"
+sha256 = "fe5069a64495bbcbc77c72a19689c4a67ddfb5ba9511f2b7b14cc062da4afba7"
