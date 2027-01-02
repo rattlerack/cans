@@ -17,3 +17,11 @@ folder = "crates/flint"
 commit = "11061391b95c74004bf0506cef1fa04d892e3279"
 sha256 = "5277ea9b712e93e203bf17206a44f10e5dc427e2a5fbaa07db040fe7bb848d0c"
 packages = ["cmake", "curl", "make", "patch", "perl", "pkg-config", "xz-utils"]
+
+[[version]]
+version = "0.1311.77681"
+repository = "https://github.com/jowharshamshiri/flint"
+folder = "crates/flint"
+commit = "214abf7851f46657848aaa84856993c5637543b6"
+sha256 = "7ee07bfa202a05a3a0826f11a87372e005523eb63a2fb424a050d718d22f026f"
+packages = ["cmake", "curl", "make", "patch", "perl", "pkg-config", "xz-utils"]
